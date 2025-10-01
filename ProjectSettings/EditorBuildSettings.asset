@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Flappy Bird 1.unity
+    guid: c06366a6f9c3d434b9ab761fdee6831f
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
